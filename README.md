@@ -29,6 +29,11 @@ The application provides controls for changing box-shadow, border-radius, colors
 
 ## Installation
 
+
+Simply click here: https://mrd-test.github.io/Box-Generator/
+
+OR:
+
 Clone the repository:
 
 ```bash
